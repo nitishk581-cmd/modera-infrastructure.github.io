@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MODERA INFRASTRUCTURE</title>
+  <meta name="description" content="MODERA INFRASTRUCTURE – Reliable residential, commercial, and industrial construction services." />
+  <style>
+    :root {
+      --primary:#0f2a44; /* deep blue */
+      --accent:#2563eb;  /* blue-600 */
+      --light:#f0f7ff;   /* blue-50 */
+      --muted:#64748b;   /* slate-500 */   /* gray-500 */
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#111827;background:#fff}
+    header{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;color:#fff}
+    .container{max-width:1200px;margin:auto;padding:24px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    nav a{color:#fff;text-decoration:none;margin-left:16px;font-weight:600}
+    .hero{padding:96px 0}
+    .hero h1{font-size:44px;margin:0 0 12px}
+    .hero p{font-size:18px;max-width:640px}
+    .btn{display:inline-block;margin-top:20px;background:var(--accent);color:#111827;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:700}
+    section{padding:64px 0}
+    h2{font-size:32px;margin-bottom:16px}
+    .grid{display:grid;gap:24px}
+    .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--light);border-radius:10px;padding:24px}
+    .card h3{margin-top:0}
+    .projects img{width:100%;border-radius:10px}
+    footer{background:var(--primary);color:#e5e7eb}
+    footer a{color:#e5e7eb;text-decoration:none}
+    .footer-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .small{color:#9ca3af;font-size:14px}
+    @media (max-width:640px){.hero h1{font-size:34px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <strong>MODERA INFRASTRUCTURE</strong>
+        <div>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <h1>Building Trust. Building the Future.</h1>
+        <p>End‑to‑end construction solutions for residential, commercial, and industrial projects—delivered on time and on budget.</p>
+        <a class="btn" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="grid grid-3">
+        <div class="card"><h3>Building Construction</h3><p>Residential and commercial building construction with strong engineering and quality materials.</p></div>
+        <div class="card"><h3>Road Work</h3><p>Road construction, paving, and infrastructure development executed to government standards.</p></div>
+        <div class="card"><h3>Civil & Government Projects</h3><p>Trusted civil contractor for government and private infrastructure projects.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Recent Projects</h2>
+      <div class="grid grid-3">
+        <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop" alt="Project 1" />
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1200&auto=format&fit=crop" alt="Project 2" />
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop" alt="Project 3" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>With years of experience, MODERA INFRASTRUCTURE is committed to safety, transparency, and superior workmanship. Our team manages every phase—from planning to handover.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="grid grid-3">
+        <div class="card"><strong>Phone</strong><p>+91 8821009514</p></div>
+        <div class="card"><strong>Email</strong><p>info@moderinfrastructure.com</p></div>
+        <div class="card"><strong>Address</strong><p>Bhopal, Madhya Pradesh, India</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>MODERA INFRASTRUCTURE</strong>
+        <p class="small">Quality • Safety • Reliability</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <p><a href="#services">Services</a><br><a href="#projects">Projects</a><br><a href="#contact">Contact</a></p>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <p class="small">© 2025 MODERA INFRASTRUCTURE. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/918821009514" target="_blank" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,.3)">💬 WhatsApp</a>
+</body>
+</html>
